@@ -8,4 +8,4 @@ Hola Mundo, abordaremos temas variados:
 * Misiones
 
 ### Más Información
-Escribir aquí
+[Escribir aquí](Contact)
