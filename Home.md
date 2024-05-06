@@ -6,3 +6,6 @@ Hola Mundo, abordaremos temas variados:
 * Avengers
 * Villanos
 * Misiones
+
+### Más Información
+Escribir aquí
