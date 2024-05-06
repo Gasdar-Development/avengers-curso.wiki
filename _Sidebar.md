@@ -1,7 +1,4 @@
 [Home](Home)
-
-
-## Body
-
+*[Quickly Start](Instalaciones)
 
 ### Footer
